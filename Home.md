@@ -6,3 +6,6 @@ Steps
 1. Control Motor through transistor
 1. Receive remote commands to turn motor on for specific amounts of time
 1. Build physical housing for electrical components
+
+Connections for testing Potentiometer
+![](https://imgur.com/a/qZVqGrF)
